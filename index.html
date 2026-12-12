@@ -79,7 +79,7 @@
       const sum = PRODUCTS.reduce((s, p) => s + p.price * (cart[p.id] || 0), 0);
       const note = document.getElementById('note').value.trim() || 'غير محدد';
       const msg = `طلب جديد:\n${lines.join('\n')}\nالمجموع: ${sum} د.أ\nالعنوان/الاسم: ${note}`;
-      location.href = `https://wa.me{PHONE}?text=${encodeURIComponent(msg)}`;
+      location.href = `https://wa.me/${PHONE}?text=${encodeURIComponent(msg)}`;
     };
 
     render();
